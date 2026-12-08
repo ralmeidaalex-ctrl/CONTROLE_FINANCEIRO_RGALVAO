@@ -1,0 +1,21 @@
+CONTROLE FINANCEIRO RGALVÃO — PACOTE PWA PARA GITHUB PAGES
+
+ARQUIVOS:
+- index.html: seu HTML original, com metadados PWA e registro do service worker.
+- manifest.webmanifest: nome, ícones e modo de instalação.
+- sw.js: cache básico para abrir o app e a tela principal offline.
+- icon-192.png e icon-512.png: ícones derivados da logo que já estava no HTML.
+
+PUBLICAÇÃO:
+1. Descompacte este ZIP.
+2. No GitHub, abra o repositório onde ficará o app.
+3. Envie TODOS os arquivos e confirme o commit na branch/pasta publicada pelo GitHub Pages.
+4. Em Settings > Pages, mantenha a fonte de publicação correta (por exemplo, Deploy from a branch, branch main, pasta /root).
+5. Aguarde o deploy ficar concluído. Abra o endereço HTTPS do GitHub Pages.
+6. No Android/Chrome: menu ⋮ > Instalar app ou Adicionar à tela inicial. No iPhone/Safari: Compartilhar > Adicionar à Tela de Início.
+
+IMPORTANTE SOBRE SINCRONIZAÇÃO:
+O HTML original usa window.claude para tentar acessar banco/usuário do ambiente Claude. Fora do Claude, ele cai em modo local, armazenando dados neste aparelho/navegador. O PWA não cria sincronização familiar entre celulares. Para isso será necessário substituir a camada window.claude por um backend próprio (por exemplo, Supabase ou Firebase) e configurar autenticação e regras de acesso.
+
+OBSERVAÇÃO:
+Este pacote não inclui dados pessoais ou financeiros da conta; o HTML enviado não contém lançamentos persistidos.
